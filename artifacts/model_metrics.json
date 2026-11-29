@@ -1,0 +1,107 @@
+{
+  "best_model": "Gradient Boosting Regressor",
+  "best_metrics": {
+    "model": "Gradient Boosting Regressor",
+    "r2_score": 0.9399,
+    "cv_r2_mean": 0.9063,
+    "rmse": 114805.87,
+    "mae": 68198.58
+  },
+  "comparison": [
+    {
+      "model": "Gradient Boosting Regressor",
+      "r2_score": 0.9399,
+      "cv_r2_mean": 0.9063,
+      "rmse": 114805.87,
+      "mae": 68198.58
+    },
+    {
+      "model": "Random Forest Regressor",
+      "r2_score": 0.9332,
+      "cv_r2_mean": 0.8907,
+      "rmse": 120997.47,
+      "mae": 71276.33
+    },
+    {
+      "model": "Extra Trees Regressor",
+      "r2_score": 0.8947,
+      "cv_r2_mean": 0.8981,
+      "rmse": 151942.44,
+      "mae": 77192.42
+    },
+    {
+      "model": "Decision Tree Regressor",
+      "r2_score": 0.8619,
+      "cv_r2_mean": 0.8284,
+      "rmse": 174065.8,
+      "mae": 92230.56
+    },
+    {
+      "model": "Ridge Regression",
+      "r2_score": 0.6988,
+      "cv_r2_mean": 0.7268,
+      "rmse": 257023.38,
+      "mae": 133071.34
+    },
+    {
+      "model": "Linear Regression",
+      "r2_score": 0.6921,
+      "cv_r2_mean": 0.7247,
+      "rmse": 259866.45,
+      "mae": 132592.99
+    }
+  ],
+  "top_features": [
+    {
+      "feature": "max_power",
+      "importance": 0.5051447053389452
+    },
+    {
+      "feature": "year",
+      "importance": 0.2287989238156659
+    },
+    {
+      "feature": "torque",
+      "importance": 0.14282301743219072
+    },
+    {
+      "feature": "km_driven",
+      "importance": 0.028210113404028143
+    },
+    {
+      "feature": "mileage",
+      "importance": 0.019698044893242322
+    },
+    {
+      "feature": "engine",
+      "importance": 0.012540777562956839
+    },
+    {
+      "feature": "transmission_Automatic",
+      "importance": 0.006773319064508688
+    },
+    {
+      "feature": "brand_Mercedes-Benz",
+      "importance": 0.00665497115944384
+    },
+    {
+      "feature": "transmission_Manual",
+      "importance": 0.0063762186203026395
+    },
+    {
+      "feature": "brand_Audi",
+      "importance": 0.0057013072865681885
+    },
+    {
+      "feature": "brand_Toyota",
+      "importance": 0.004970590076560671
+    },
+    {
+      "feature": "brand_Tata",
+      "importance": 0.004278378322873848
+    }
+  ],
+  "dataset_rows": 6926,
+  "train_rows": 5540,
+  "test_rows": 1386
+}
